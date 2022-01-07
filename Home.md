@@ -1,5 +1,11 @@
-Welcome to the conolimi wiki!
+Welcome to the conolimi (collaborative nonlinear mind map) wiki!
 
 Illustrative drawings coming soon, today is 1.3.2022.
 
-Using Slack and Trello for getting things together.
+Ideas:
+
+- Voting system for nodes
+- Google Keep, Trello, etc. syncing or importing
+- Optional 3D-environment, sphere-mode, VR with speech recognition?
+- AI created tags for structuring nodes
+
