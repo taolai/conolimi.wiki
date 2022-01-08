@@ -1,4 +1,4 @@
-Welcome to the conolimi (collaborative nonlinear mind map [or freeform concept map]) wiki!
+Welcome to the conolimi (collaborative nonlinear mind map [or free-form concept map]) wiki!
 
 Illustrative drawings coming soon, today is 1.3.2022.
 
